@@ -25,6 +25,7 @@ CREATE TABLE `messages` (
   `utilisateur_id` int(11) DEFAULT NULL,
   PRIMARY KEY (`message_id`),
   KEY `contrainte_cle_etrangere_utilisateur` (`utilisateur_id`),
+  KEY `idx_conversation` (`conversation`),
   CONSTRAINT `contrainte_cle_etrangere_utilisateur` FOREIGN KEY (`utilisateur_id`) REFERENCES `utilisateurs` (`id`)
 ) ENGINE=InnoDB; 
 
